@@ -7,7 +7,7 @@
 <p align="center">
   <img src="assets/hero.webp" width="100%" alt="Tahir Hasan — Biotechnology, Bioinformatics, Agro-Biotechnology"/>
   <br>
-  <img src="https://github.com/tahir-hasan-farooqi.png" width="128" alt="Tahir Hasan"/>
+  <img src="assets/logo.webp" width="150" alt="Tahir Hasan embroidered logo"/>
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=780&height=36&lines=MS+Biotechnology+%40+University+of+Verona+%F0%9F%87%AE%F0%9F%87%B9;CRISPR+Genome+Editing+%26+Plant+Stress+Tolerance;Computational+Biology+%C2%B7+Genomics+%C2%B7+AI+for+Biotech;Building+small+ML+%26+bioinformatics+tools+for+science;Founder+%40+Yi+Connect+%C2%B7+BBT+Lectures" alt="Typing SVG"/>
 </p>
