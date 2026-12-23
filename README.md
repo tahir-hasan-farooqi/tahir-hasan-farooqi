@@ -71,7 +71,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 <!-- PROJECTS:START -->
 | Project | Description | Stars | Forks | Language |
 |---|---|---|---|---|
-| _First tool shipping soon_ | CodonLab in progress | — | — | Python |
+| [hasan-codon-studio](https://github.com/tahir-hasan-farooqi/hasan-codon-studio) | Hasan Codon Studio by Tahir Hasan — advanced codon analysis: GC, CAI, ENC, RSCU, Tm, ORF, variant consequence | ⭐ 0 | 🍴 0 | HTML |
 <!-- PROJECTS:END -->
 
 <p align="center"><img src="assets/journey.svg" width="100%" alt="Research journey"/></p>
