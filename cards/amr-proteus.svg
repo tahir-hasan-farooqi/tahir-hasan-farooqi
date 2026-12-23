@@ -1,45 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="232" viewBox="0 0 340 232">
-<defs>
-  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#7C3AED"/><stop offset="0.55" stop-color="#A855F7"/><stop offset="1" stop-color="#38BDF8"/>
-  </linearGradient>
-  <filter id="s" x="-10%" y="-10%" width="120%" height="135%">
-    <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#7C3AED" flood-opacity="0.22"/>
-  </filter>
-  <clipPath id="c"><rect x="8" y="8" width="324" height="212" rx="20"/></clipPath>
-</defs>
-<style>
-  .card { animation: rise .9s cubic-bezier(.2,.8,.2,1) 0.25s both; }
-  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
-  .border { stroke-dasharray: 1100; stroke-dashoffset: 1100; animation: draw 1.8s ease-out 0.55s forwards; }
-  @keyframes draw { to { stroke-dashoffset: 0; } }
-  .logo { transform-box: fill-box; transform-origin: center; animation: float 3.4s ease-in-out 0.25s infinite; }
-  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
-  .shine { animation: shine 5s ease-in-out 1.75s infinite; }
-  @keyframes shine { 0% { transform: translateX(-120px); } 35%, 100% { transform: translateX(470px); } }
-  .title { font: 700 23px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #2E1065; }
-  .pill { font: 700 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #FFFFFF; letter-spacing: .7px; }
-  .desc { font: 500 14.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #6D28D9; }
-  .arrow { font: 700 17px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #A855F7; }
-</style>
-<g class="card">
-  <rect x="8" y="8" width="324" height="212" rx="20" fill="#FFFFFF" filter="url(#s)"/>
-  <g clip-path="url(#c)">
-    <rect x="8" y="8" width="324" height="7" fill="url(#g)"/>
-    <rect class="shine" x="0" y="8" width="60" height="212" fill="#FFFFFF" opacity="0.35" transform="skewX(-20)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="250" viewBox="0 0 520 250" role="img" aria-label="AMR Surveillance">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26173E"/><stop offset="0.55" stop-color="#1B0B38"/><stop offset="1" stop-color="#0D0221"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DA11C9"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.65"/><stop offset="1" stop-color="#FFFF4C"/>
+      <animate attributeName="x1" values="0;0.35;0" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.65;1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect x="6" y="6" width="508" height="238" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="520" height="250" fill="url(#bg)"/>
+    <circle cx="70" cy="30" r="95" fill="#DA11C9" opacity="0.5" filter="url(#blur)">
+      <animate attributeName="cx" values="70;130;70" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="470" cy="225" r="105" fill="#FFFF4C" opacity="0.42" filter="url(#blur)">
+      <animate attributeName="cx" values="470;410;470" dur="12s" repeatCount="indefinite"/></circle>
+    <!-- frosted glass panel -->
+    <rect x="18" y="18" width="484" height="214" rx="22" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
+    <rect x="18" y="18" width="484" height="104" rx="22" fill="#FFFFFF" fill-opacity="0.05"/>
+    <rect x="-160" y="0" width="150" height="250" fill="url(#shine)" transform="skewX(-18)">
+      <animate attributeName="x" values="-220;760" dur="5.5s" repeatCount="indefinite"/></rect>
+    <!-- glass icon tile -->
+    <rect x="42" y="42" width="132" height="166" rx="20" fill="#FFFFFF" fill-opacity="0.09" stroke="url(#edge)" stroke-width="1.6"/>
+    <g transform="translate(21,14) scale(0.86)" fill="none" stroke="#DA11C9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+      <path d="M87 28 L138 48 V105 C138 150 115 178 87 196 C59 178 36 150 36 105 V48 Z"/><path d="M62 108 L80 126 L114 82" stroke="#FFFF4C"/>
+      <animateTransform attributeName="transform" type="translate" values="21 14;21 9;21 14" dur="5s" repeatCount="indefinite" additive="replace"/>
+    </g>
+    <text x="200" y="82" font-family="Rajdhani,'Segoe UI',Helvetica,Arial,sans-serif" font-size="33" font-weight="700" letter-spacing="0.5" fill="#FFFFFF">AMR Surveillance</text>
+    <rect x="200" y="98" width="150" height="4" rx="2" fill="url(#edge)"/>
+    <text x="200" y="134" font-family="Rajdhani,'Segoe UI',sans-serif" font-size="16" font-weight="600" letter-spacing="2.5" fill="#DA11C9">PAK-EURO JMLS · 2025</text>
+    <text x="200" y="166" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#DDD6FE">16S rRNA methylases in P. mirabilis</text>
+    <text x="200" y="200" font-family="Rajdhani,'Segoe UI',sans-serif" font-size="15" letter-spacing="2" fill="#FFFFFF" opacity="0.75">READ PAPER ↗</text>
   </g>
-  <rect class="border" x="8" y="8" width="324" height="212" rx="20" fill="none" stroke="url(#g)" stroke-width="2.5"/>
-  <text class="arrow" x="310" y="38" text-anchor="middle">&#8599;</text>
-  <g class="logo" transform="translate(142,34)">
-    <circle cx="28" cy="28" r="26" fill="#F5F3FF" stroke="url(#g)" stroke-width="2"/>
-    <rect x="16" y="21" width="24" height="14" rx="7" fill="none" stroke="#7C3AED" stroke-width="2.6"/>
-    <circle cx="23" cy="28" r="3" fill="#38BDF8"/>
-    <circle cx="33" cy="28" r="2.5" fill="#A855F7"/>
-    <path d="M12 25 L16 26 M12 31 L16 30 M40 26 L44 24 M40 30 L44 32" stroke="#7C3AED" stroke-width="2" stroke-linecap="round"/>
-  </g>
-  <text class="title" x="170" y="124" text-anchor="middle">AMR Surveillance</text>
-  <rect x="60" y="137" width="220" height="26" rx="13" fill="url(#g)"/>
-  <text class="pill" x="170" y="150" text-anchor="middle" dominant-baseline="central">PAK-EURO JMLS · 2025</text>
-  <text class="desc" x="170" y="193" text-anchor="middle">16S rRNA methylases in P. mirabilis</text>
-</g>
+  <rect x="6" y="6" width="508" height="238" rx="26" fill="none" stroke="url(#edge)" stroke-width="2"/>
 </svg>
