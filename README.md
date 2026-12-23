@@ -25,7 +25,7 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
-### 🧬 About Me
+<p align="left"><img src="assets/h-about.svg" width="100%" alt="about"/></p>
 
 Passionate **biotechnologist and bioinformatician** bridging wet-lab science with computational biology and AI. My work spans molecular biology, genomics, plant biotechnology, NGS data analysis and bioinformatics tool development — with research interests in **genetic engineering, plant stress tolerance, sustainable agriculture, disease resistance and crop improvement**.
 
@@ -64,7 +64,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
-### 🧬 Live Projects
+<p align="left"><img src="assets/h-projects.svg" width="100%" alt="projects"/></p>
 
 <p align="center"><img src="assets/codon-ticker.svg" width="100%" alt="Codon ticker"/></p>
 
@@ -76,7 +76,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 
 <p align="center"><img src="assets/journey.svg" width="100%" alt="Research journey"/></p>
 
-### 📚 Selected Publications
+<p align="left"><img src="assets/h-publications.svg" width="100%" alt="publications"/></p>
 
 - [**Recent Advances in Organocatalysis for Sustainable Organic Transformations**](https://journal-of-social-education.org/index.php/Jorunal/article/view/866) — *Physical Education, Health and Social Sciences* (2025)
 - [**Biochemistry of Plant–Virus Interactions: RNA Silencing, Host Proteins, and Biotechnology-Based Resistance**](https://doi.org/10.53762/grjnst.03.03.50) — *Global Research Journal of Natural Science and Technology* (2025)
@@ -86,7 +86,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
-### 🧪 Wet-Lab × Dry-Lab Toolkit
+<p align="left"><img src="assets/h-toolkit.svg" width="100%" alt="toolkit"/></p>
 
 <p align="center">
   <img src="assets/toolkit.svg" width="100%" alt="Toolkit"/>
@@ -95,7 +95,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 <p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
 
-### 💼 Journey
+<p align="left"><img src="assets/h-journey.svg" width="100%" alt="journey"/></p>
 
 - **Founder & Project Manager — Yi Connect** (2024–Present) · Empowering students to explore education beyond borders
 - **Study Abroad Consultant — Bright Future Team (BBT)** (2023–Present)
@@ -103,7 +103,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 - **Scientific Research Writing Intern — MARS, Multiomics Academy of Research & Science** (2023–2024)
 - **Founder & Content Creator — BBT Lectures** (2020–2022) · Free lectures for students during COVID-19
 
-### 🏆 Honors & Certifications
+<p align="left"><img src="assets/h-honors.svg" width="100%" alt="honors"/></p>
 
 <details>
 <summary><b>7 honors & awards</b> — click to expand</summary>
@@ -134,7 +134,7 @@ Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopki
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tahir-hasan-farooqi&hide_border=true&background=FFFFFF&ring=A855F7&fire=38BDF8&currStreakLabel=7C3AED&currStreakNum=2E1065&sideNums=2E1065&sideLabels=6D28D9&dates=94A3B8&border_radius=18" alt="GitHub streak" height="165">
 </p>
 
-### 🤝 Let's Connect
+<p align="left"><img src="assets/h-connect.svg" width="100%" alt="connect"/></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
