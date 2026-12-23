@@ -5,7 +5,9 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,45:7C3AED,75:A855F7,100:38BDF8&height=280&section=header&text=Hello%2C%20I%27m%20Tahir!%20%F0%9F%A7%AC&fontSize=54&fontColor=ffffff&fontAlignY=34&desc=Biotechnologist%20%C2%B7%20Bioinformatician%20%C2%B7%20Researcher%20%C2%B7%20Founder&descSize=19&descAlignY=52&animation=fadeIn" width="100%" alt="Hello, I'm Tahir!"/>
+  <img src="assets/hero.svg" width="100%" alt="Tahir Hasan — Biotechnology, Bioinformatics, Agro-Biotechnology"/>
+  <br>
+  <img src="https://github.com/tahir-hasan-farooqi.png" width="128" alt="Tahir Hasan"/>
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=780&height=36&lines=MS+Biotechnology+%40+University+of+Verona+%F0%9F%87%AE%F0%9F%87%B9;CRISPR+Genome+Editing+%26+Plant+Stress+Tolerance;Computational+Biology+%C2%B7+Genomics+%C2%B7+AI+for+Biotech;Building+small+ML+%26+bioinformatics+tools+for+science;Founder+%40+Yi+Connect+%C2%B7+BBT+Lectures" alt="Typing SVG"/>
 </p>
@@ -86,6 +88,20 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
 </p>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,r,git,github,linux,html,css,js,vscode&theme=dark" alt="Tech stack icons"/>
+</p>
+
+---
+
+### 🚀 Currently Building
+
+Small, open tools at the intersection of **machine learning, biotechnology and bioinformatics** — sequence analysis helpers, ML models for DNA/RNA/protein data, and practical utilities for researchers. New repositories will appear here as they ship: [browse all repositories](https://github.com/tahir-hasan-farooqi?tab=repositories).
+
+- 🌱 Currently learning: deep learning for genomics, transformer models for biological sequences
+- 💬 Ask me about: CRISPR, plant stress tolerance, bioinformatics workflows, studying in Italy
+- ⚡ Fun fact: I founded BBT Lectures during COVID-19 so classmates with power/internet issues never missed a lecture
+
 ---
 
 ### 💼 Journey
@@ -96,15 +112,52 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 - **Scientific Research Writing Intern — MARS, Multiomics Academy of Research & Science** (2023–2024)
 - **Founder & Content Creator — BBT Lectures** (2020–2022) · Free lectures for students during COVID-19
 
-### 🏆 Honors
+### 🏆 Honors & Certifications
 
-Best Student Award · Distinction in Biotechnology · Dean's List · Research Excellence Award · Merit Scholarship · Best Poster Presentation · Academic Excellence Award
+<details>
+<summary><b>7 honors & awards</b> — click to expand</summary>
+<br>
+
+- 🏅 Best Student Award — University of Peshawar (2023)
+- 🎓 Distinction in Biotechnology — University of Peshawar (2023)
+- 📜 Dean's List — University of Peshawar (2022)
+- 🔬 Research Excellence Award — University of Peshawar (2022)
+- 🎖️ Merit Scholarship — Government of Pakistan (2021)
+- 🖼️ Best Poster Presentation — National Biotechnology Conference (2021)
+- 🌟 Academic Excellence Award — BISE Mardan (2019)
+
+</details>
+
+<details>
+<summary><b>55+ certifications</b> — click to expand</summary>
+<br>
+
+Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopkins), Python for Genomic Data Science, Cancer Biology (Johns Hopkins), Immunology (Rice), Drug Discovery (UC San Diego), Whole Genome Sequencing (DTU), Industrial Biotechnology (Manchester), Google Project Management & Data Analytics, and more — full list on [LinkedIn](https://www.linkedin.com/in/tahirhasan-cobam-uop/details/certifications/).
+
+</details>
 
 ---
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tahir-hasan-farooqi&show_icons=true&theme=tokyonight&hide_border=true&title_color=A855F7&icon_color=38BDF8" alt="GitHub stats" height="165">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tahir-hasan-farooqi&theme=tokyonight&hide_border=true&ring=A855F7&fire=38BDF8&currStreakLabel=A855F7" alt="GitHub streak" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tahir-hasan-farooqi&layout=compact&theme=tokyonight&hide_border=true&title_color=A855F7" alt="Top languages" height="165">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=tahir-hasan-farooqi&theme=dracula&no-frame=true&no-bg=true&column=7" alt="GitHub trophies"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tahir-hasan-farooqi&theme=tokyo-night&hide_border=true&area=true&color=A855F7&line=7C3AED&point=38BDF8" alt="Contribution activity graph" width="100%"/>
+</p>
+
+### 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://tahirhasanfarooqi.blogspot.com/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:thasanfarooqi@gmail.com"><img src="https://img.shields.io/badge/thasanfarooqi@gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center"><i>“We Seek, We Gain, We Give.”</i></p>
