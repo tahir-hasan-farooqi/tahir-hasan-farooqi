@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://tahir-hasan-farooqi.github.io/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:thasanfarooqi@gmail.com"><img src="https://img.shields.io/badge/Email-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://tahir-hasan-farooqi.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a>
+  <a href="mailto:thasanfarooqi@gmail.com"><img src="assets/btn-email.svg" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=tahir-hasan-farooqi&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views">
 </p>
 
@@ -37,12 +37,12 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 - 🤝 Open to research collaborations, internships and academic projects
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Biotechnology-4C1D95?style=flat-square" alt="Biotechnology">
-  <img src="https://img.shields.io/badge/Bioinformatics-7C3AED?style=flat-square" alt="Bioinformatics">
-  <img src="https://img.shields.io/badge/Agro--Biotechnology-A855F7?style=flat-square" alt="Agro-Biotechnology">
-  <img src="https://img.shields.io/badge/CRISPR--Cas9-6D28D9?style=flat-square" alt="CRISPR-Cas9">
-  <img src="https://img.shields.io/badge/Genomics-8B5CF6?style=flat-square" alt="Genomics">
-  <img src="https://img.shields.io/badge/AI_for_Biotech-38BDF8?style=flat-square" alt="AI for Biotech">
+  <img src="https://img.shields.io/badge/Biotechnology-4C1D95?style=for-the-badge" alt="Biotechnology">
+  <img src="https://img.shields.io/badge/Bioinformatics-7C3AED?style=for-the-badge" alt="Bioinformatics">
+  <img src="https://img.shields.io/badge/Agro--Biotechnology-A855F7?style=for-the-badge" alt="Agro-Biotechnology">
+  <img src="https://img.shields.io/badge/CRISPR--Cas9-6D28D9?style=for-the-badge" alt="CRISPR-Cas9">
+  <img src="https://img.shields.io/badge/Genomics-8B5CF6?style=for-the-badge" alt="Genomics">
+  <img src="https://img.shields.io/badge/AI_for_Biotech-38BDF8?style=for-the-badge" alt="AI for Biotech">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
@@ -137,9 +137,9 @@ Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopki
 <p align="left"><img src="assets/h-connect.svg" width="100%" alt="connect"/></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://tahir-hasan-farooqi.github.io/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:thasanfarooqi@gmail.com"><img src="https://img.shields.io/badge/thasanfarooqi@gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://tahir-hasan-farooqi.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a>
+  <a href="mailto:thasanfarooqi@gmail.com"><img src="assets/btn-email.svg" alt="Email"></a>
 </p>
 
 <p align="center"><i>“We Seek, We Gain, We Give.”</i></p>
