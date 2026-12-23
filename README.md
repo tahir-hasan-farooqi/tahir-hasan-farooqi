@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <img src="assets/hero.webp" width="100%" alt="Tahir Hasan — Biotechnology, Bioinformatics, Agro-Biotechnology"/>
+  <img src="assets/header.svg" width="100%" alt="Tahir Hasan — Biotechnology, Bioinformatics, Agro-Biotechnology"/>
   <br>
   <img src="assets/logo.webp" width="150" alt="Tahir Hasan embroidered logo"/>
   <br>
@@ -141,8 +141,8 @@ Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopki
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tahir-hasan-farooqi&show_icons=true&hide_border=true&bg_color=26173E&title_color=DA11C9&icon_color=1BD7F8&text_color=F5F3FF&border_radius=18" alt="GitHub stats" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tahir-hasan-farooqi&hide_border=true&background=26173E&ring=DA11C9&fire=FFFF4C&currStreakLabel=1BD7F8&currStreakNum=F5F3FF&sideNums=F5F3FF&sideLabels=C4B5FD&dates=94A3B8&border_radius=18" alt="GitHub streak" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=tahir-hasan-farooqi&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&icon_color=A855F7&text_color=2E1065&border_radius=18" alt="GitHub stats" height="165">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tahir-hasan-farooqi&hide_border=true&background=FFFFFF&ring=A855F7&fire=38BDF8&currStreakLabel=7C3AED&currStreakNum=2E1065&sideNums=2E1065&sideLabels=6D28D9&dates=94A3B8&border_radius=18" alt="GitHub streak" height="165">
 </p>
 
 ### 🤝 Let's Connect
@@ -155,4 +155,4 @@ Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopki
 
 <p align="center"><i>“We Seek, We Gain, We Give.”</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,45:A855F7,75:7C3AED,100:4C1D95&height=120&section=footer" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt="We Seek, We Gain, We Give"/>
