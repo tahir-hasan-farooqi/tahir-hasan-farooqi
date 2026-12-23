@@ -141,15 +141,6 @@ Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopki
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tahir-hasan-farooqi&show_icons=true&theme=tokyonight&hide_border=true&title_color=A855F7&icon_color=38BDF8" alt="GitHub stats" height="165">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tahir-hasan-farooqi&theme=tokyonight&hide_border=true&ring=A855F7&fire=38BDF8&currStreakLabel=A855F7" alt="GitHub streak" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tahir-hasan-farooqi&layout=compact&theme=tokyonight&hide_border=true&title_color=A855F7" alt="Top languages" height="165">
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tahir-hasan-farooqi&theme=dracula&no-frame=true&no-bg=true&column=7" alt="GitHub trophies"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tahir-hasan-farooqi&theme=tokyo-night&hide_border=true&area=true&color=A855F7&line=7C3AED&point=38BDF8" alt="Contribution activity graph" width="100%"/>
 </p>
 
 ### 🤝 Let's Connect
