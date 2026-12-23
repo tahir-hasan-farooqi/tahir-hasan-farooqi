@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://tahirhasanfarooqi.blogspot.com/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
+  <a href="https://tahir-hasan-farooqi.github.io/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:thasanfarooqi@gmail.com"><img src="https://img.shields.io/badge/Email-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=tahir-hasan-farooqi&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views">
 </p>
@@ -149,7 +149,7 @@ Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopki
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://tahirhasanfarooqi.blogspot.com/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
+  <a href="https://tahir-hasan-farooqi.github.io/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:thasanfarooqi@gmail.com"><img src="https://img.shields.io/badge/thasanfarooqi@gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
