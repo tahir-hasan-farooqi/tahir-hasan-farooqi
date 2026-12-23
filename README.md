@@ -23,7 +23,7 @@
   <sub>🇮🇹 <b>Università degli Studi di Verona</b> — MS Biotechnology &nbsp;·&nbsp; 🧬 <b>ISCB RSG</b> Computational Biology &nbsp;·&nbsp; 🦠 <b>ASM</b> Global Outreach &nbsp;·&nbsp; 🌍 Founder @ <b>Yi Connect</b> &amp; <b>BBT Lectures</b></sub>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
 ### 🧬 About Me
 
@@ -45,7 +45,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
   <img src="https://img.shields.io/badge/AI_for_Biotech-38BDF8?style=flat-square" alt="AI for Biotech">
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
 <h2 align="center">🌟 Featured Research</h2>
 
@@ -62,7 +62,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
   <a href="https://github.com/tahir-hasan-farooqi?tab=repositories"><img src="cards/bioai-lab.svg" width="48%" alt="Next-Gen Bio-AI"/></a>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
 ### 📚 Selected Publications
 
@@ -72,39 +72,16 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 - [**CRISPR-Based Genome Editing Technologies in Cancer Research and Their Applications in Functional Drug Screening**](https://jmhsr.com/index.php/jmhsr/article/view/572) — *Journal of Medical & Health Sciences Review* (2025)
 - [**Molecular Surveillance of 16S rRNA Methylase Genes in Aminoglycoside-Resistant Proteus mirabilis**](https://readersinsight.net/index.php/PJMLS/article/view/3371) — *Pak-Euro Journal of Medical and Life Sciences* (2025)
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
 ### 🧪 Wet-Lab × Dry-Lab Toolkit
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
-  <img src="https://img.shields.io/badge/Machine_Learning-7C3AED?style=flat-square" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Biopython-A855F7?style=flat-square&logo=python&logoColor=white" alt="Biopython"/>
-  <img src="https://img.shields.io/badge/BLAST_%26_NGS-6D28D9?style=flat-square" alt="BLAST & NGS"/>
-  <img src="https://img.shields.io/badge/3D_Protein_Modeling-8B5CF6?style=flat-square" alt="3D Protein Modeling"/>
-  <img src="https://img.shields.io/badge/NCBI_%C2%B7_EMBL_%C2%B7_RCSB_PDB-4C1D95?style=flat-square" alt="Bio Databases"/>
-  <img src="https://img.shields.io/badge/CRISPR_%26_Cloning-7C3AED?style=flat-square" alt="CRISPR & Cloning"/>
-  <img src="https://img.shields.io/badge/PCR_%C2%B7_ELISA_%C2%B7_Flow_Cytometry-A855F7?style=flat-square" alt="Wet Lab"/>
-  <img src="https://img.shields.io/badge/Git_%26_GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Git & GitHub"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="assets/toolkit.svg" width="100%" alt="Toolkit"/>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,git,github,linux,html,css,js,vscode&theme=dark" alt="Tech stack icons"/>
-</p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
----
-
-### 🚀 Currently Building
-
-Small, open tools at the intersection of **machine learning, biotechnology and bioinformatics** — sequence analysis helpers, ML models for DNA/RNA/protein data, and practical utilities for researchers. New repositories will appear here as they ship: [browse all repositories](https://github.com/tahir-hasan-farooqi?tab=repositories).
-
-- 🌱 Currently learning: deep learning for genomics, transformer models for biological sequences
-- 💬 Ask me about: CRISPR, plant stress tolerance, bioinformatics workflows, studying in Italy
-- ⚡ Fun fact: I founded BBT Lectures during COVID-19 so classmates with power/internet issues never missed a lecture
-
----
 
 ### 💼 Journey
 
@@ -138,7 +115,7 @@ Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopki
 
 </details>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tahir-hasan-farooqi&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&icon_color=A855F7&text_color=2E1065&border_radius=18" alt="GitHub stats" height="165">
