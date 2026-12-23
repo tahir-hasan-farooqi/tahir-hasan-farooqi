@@ -50,14 +50,14 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 <h2 align="center">🌟 Featured Research</h2>
 
 <p align="center">
-  <a href="https://doi.org/10.62019/52m6p319"><img src="cards/crispr-cancer.svg" width="49%" alt="CRISPR Oncology"/></a>
-  <a href="https://doi.org/10.31580/syr1zh46"><img src="cards/amr-proteus.svg" width="49%" alt="AMR Surveillance"/></a>
-  <a href="https://fmhr.net/index.php/fmhr/article/view/1035"><img src="cards/smart-hydrogels.svg" width="49%" alt="Smart Hydrogels"/></a>
+  <a href="https://doi.org/10.62019/52m6p319"><img src="cards/crispr-cancer.svg" width="48%" alt="CRISPR Oncology"/></a>
+  <a href="https://doi.org/10.31580/syr1zh46"><img src="cards/amr-proteus.svg" width="48%" alt="AMR Surveillance"/></a>
+  <a href="https://fmhr.net/index.php/fmhr/article/view/1035"><img src="cards/smart-hydrogels.svg" width="48%" alt="Smart Hydrogels"/></a>
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/details/publications/"><img src="cards/plant-virus-rnai.svg" width="49%" alt="Plant-Virus RNAi"/></a>
-  <a href="https://doi.org/10.63163/jpehss.v3i4.866"><img src="cards/green-catalysis.svg" width="49%" alt="Organocatalysis"/></a>
-  <a href="https://github.com/tahir-hasan-farooqi?tab=repositories"><img src="cards/bioai-lab.svg" width="49%" alt="Next-Gen Bio-AI"/></a>
+  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/details/publications/"><img src="cards/plant-virus-rnai.svg" width="48%" alt="Plant-Virus RNAi"/></a>
+  <a href="https://doi.org/10.63163/jpehss.v3i4.866"><img src="cards/green-catalysis.svg" width="48%" alt="Organocatalysis"/></a>
+  <a href="https://github.com/tahir-hasan-farooqi?tab=repositories"><img src="cards/bioai-lab.svg" width="48%" alt="Next-Gen Bio-AI"/></a>
 </p>
 
 ---
