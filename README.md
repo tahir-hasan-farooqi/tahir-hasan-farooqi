@@ -66,9 +66,9 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 
 ### 📚 Selected Publications
 
-- [**Understanding the Molecular Basis of Heavy Metal Stress Tolerance in Plants**](https://doi.org/10.1007/978-981-96-4030-5_5) — Springer Nature, *Heavy Metals Toxicity in Plants* (2025) · [DOI](https://doi.org/10.1007/978-981-96-4030-5_5)
-- [**Bioinformatics Approaches in Advancing Plant Stress Tolerance**](https://doi.org/10.1007/978-981-96-2298-1_9) — Springer Nature, *Recent Trends in Plant Biotechnology* (2025) · [DOI](https://doi.org/10.1007/978-981-96-2298-1_9)
-- [**Genome Editing in Plants: CRISPR-Cas9 and Beyond**](https://doi.org/10.1007/978-981-96-2298-1_5) — Springer Nature, *Recent Trends in Plant Biotechnology* (2025) · [DOI](https://doi.org/10.1007/978-981-96-2298-1_5)
+- [**Understanding the Molecular Basis of Heavy Metal Stress Tolerance in Plants**](https://link.springer.com/chapter/10.1007/978-981-96-4030-5_5) — Springer Nature, *Heavy Metals Toxicity in Plants* (2025)
+- [**Bioinformatics Approaches in Advancing Plant Stress Tolerance**](https://link.springer.com/chapter/10.1007/978-981-96-2298-1_9) — Springer Nature, *Recent Trends in Plant Biotechnology* (2025)
+- [**Genome Editing in Plants: CRISPR-Cas9 and Beyond**](https://link.springer.com/chapter/10.1007/978-981-96-2298-1_5) — Springer Nature, *Recent Trends in Plant Biotechnology* (2025)
 - [**Bioinformatics and its Applications in Plant Sciences**](https://www.linkedin.com/in/tahirhasan-cobam-uop/details/publications/) — *Universal Journal of Plant Science* (2025)
 - [**Advancements in CRISPR-Cas9 Technology for Plant Genome Editing**](https://www.linkedin.com/in/tahirhasan-cobam-uop/details/publications/) — *Universal Journal of Plant Science* (2025)
 
