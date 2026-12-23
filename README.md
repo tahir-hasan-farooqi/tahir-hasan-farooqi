@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://tahir-hasan-farooqi.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a>
-  <a href="mailto:thasanfarooqi@gmail.com"><img src="assets/btn-email.svg" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="assets/btn-linkedin.svg" width="155" alt="LinkedIn"></a>
+  <a href="https://tahir-hasan-farooqi.github.io/"><img src="assets/btn-portfolio.svg" width="155" alt="Portfolio"></a>
+  <a href="mailto:thasanfarooqi@gmail.com"><img src="assets/btn-email.svg" width="155" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=tahir-hasan-farooqi&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views">
 </p>
 
@@ -137,9 +137,9 @@ Bioinformatics & Genomic Data Science specializations (UC San Diego, Johns Hopki
 <p align="left"><img src="assets/h-connect.svg" width="100%" alt="connect"/></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://tahir-hasan-farooqi.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a>
-  <a href="mailto:thasanfarooqi@gmail.com"><img src="assets/btn-email.svg" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/"><img src="assets/btn-linkedin.svg" width="155" alt="LinkedIn"></a>
+  <a href="https://tahir-hasan-farooqi.github.io/"><img src="assets/btn-portfolio.svg" width="155" alt="Portfolio"></a>
+  <a href="mailto:thasanfarooqi@gmail.com"><img src="assets/btn-email.svg" width="155" alt="Email"></a>
 </p>
 
 <p align="center"><i>“We Seek, We Gain, We Give.”</i></p>
