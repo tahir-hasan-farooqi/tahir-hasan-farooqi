@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#170A38"/><stop offset="0.5" stop-color="#6D28D9"/><stop offset="1" stop-color="#0369A1"/></linearGradient><style>.s{stroke-dasharray:20 12;animation:c 2.4s linear infinite}@keyframes c{to{stroke-dashoffset:-64}}</style></defs>
+<rect x="6" y="8" width="1188" height="56" rx="28" fill="url(#g)"/>
+<ellipse cx="600" cy="12" rx="480" ry="20" fill="#FFFFFF" opacity="0.14"/>
+<g transform="translate(52,36)"><path class="s" d="M-9 -17 Q9 -8 -9 0 Q9 8 -9 17" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/><path class="s" d="M9 -17 Q-9 -8 9 0 Q-9 8 9 17" fill="none" stroke="#E879F9" stroke-width="4" stroke-linecap="round"/></g>
+<text x="84" y="47" font-family="Rajdhani,Segoe UI,sans-serif" font-size="30" font-weight="700" letter-spacing="4" fill="#FFFFFF">LET'S CONNECT</text></svg>
