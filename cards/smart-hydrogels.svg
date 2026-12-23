@@ -36,5 +36,5 @@
   <rect x="64" y="137" width="212" height="26" rx="13" fill="url(#g)"/>
   <text class="pill" x="170" y="150" text-anchor="middle" dominant-baseline="central">FRONTIER MHR · 2025</text>
   <text class="desc" x="170" y="193" text-anchor="middle">Enzyme-responsive targeted delivery</text>
-<g opacity="0.9"><circle cx="38" cy="46" r="15" fill="#A855F7" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.8"/><ellipse cx="33" cy="40" rx="6" ry="3" fill="#FFFFFF" opacity="0.85" transform="rotate(-25 33 40)"/><circle cx="306" cy="186" r="19" fill="#38BDF8" fill-opacity="0.13" stroke="#FFFFFF" stroke-opacity="0.8"/><ellipse cx="299" cy="178" rx="7" ry="3.5" fill="#FFFFFF" opacity="0.85" transform="rotate(-25 299 178)"/><circle cx="52" cy="192" r="9" fill="#E879F9" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.8"/><ellipse cx="49" cy="188" rx="3.5" ry="1.8" fill="#FFFFFF" opacity="0.85" transform="rotate(-25 49 188)"/></g></g>
+</g>
 </svg>
