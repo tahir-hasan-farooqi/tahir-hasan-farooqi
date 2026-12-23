@@ -50,15 +50,15 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 <h2 align="center">🌟 Featured Research</h2>
 
 <p align="center">
-  <a href="https://doi.org/10.62019/52m6p319"><img src="cards/crispr-cancer.svg" width="48%" alt="CRISPR Oncology"/></a>
-  <a href="https://doi.org/10.31580/syr1zh46"><img src="cards/amr-proteus.svg" width="48%" alt="AMR Surveillance"/></a>
+  <a href="https://jmhsr.com/index.php/jmhsr/article/view/572"><img src="cards/crispr-cancer.svg" width="48%" alt="CRISPR Oncology"/></a>
+  <a href="https://readersinsight.net/index.php/PJMLS/article/view/3371"><img src="cards/amr-proteus.svg" width="48%" alt="AMR Surveillance"/></a>
 </p>
 <p align="center">
-  <a href="https://fmhr.net/index.php/fmhr/article/view/1035"><img src="cards/smart-hydrogels.svg" width="48%" alt="Smart Hydrogels"/></a>
-  <a href="https://www.linkedin.com/in/tahirhasan-cobam-uop/details/publications/"><img src="cards/plant-virus-rnai.svg" width="48%" alt="Plant-Virus RNAi"/></a>
+  <a href="https://fmhr.net/index.php/fmhr/article/view/1035/857"><img src="cards/smart-hydrogels.svg" width="48%" alt="Smart Hydrogels"/></a>
+  <a href="https://doi.org/10.53762/grjnst.03.03.50"><img src="cards/plant-virus-rnai.svg" width="48%" alt="Plant-Virus RNAi"/></a>
 </p>
 <p align="center">
-  <a href="https://doi.org/10.63163/jpehss.v3i4.866"><img src="cards/green-catalysis.svg" width="48%" alt="Organocatalysis"/></a>
+  <a href="https://journal-of-social-education.org/index.php/Jorunal/article/view/866"><img src="cards/green-catalysis.svg" width="48%" alt="Organocatalysis"/></a>
   <a href="https://github.com/tahir-hasan-farooqi?tab=repositories"><img src="cards/bioai-lab.svg" width="48%" alt="Next-Gen Bio-AI"/></a>
 </p>
 
@@ -66,11 +66,11 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 
 ### 📚 Selected Publications
 
-- [**Understanding the Molecular Basis of Heavy Metal Stress Tolerance in Plants**](https://link.springer.com/chapter/10.1007/978-981-96-4030-5_5) — Springer Nature, *Heavy Metals Toxicity in Plants* (2025)
-- [**Bioinformatics Approaches in Advancing Plant Stress Tolerance**](https://link.springer.com/chapter/10.1007/978-981-96-2298-1_9) — Springer Nature, *Recent Trends in Plant Biotechnology* (2025)
-- [**Genome Editing in Plants: CRISPR-Cas9 and Beyond**](https://link.springer.com/chapter/10.1007/978-981-96-2298-1_5) — Springer Nature, *Recent Trends in Plant Biotechnology* (2025)
-- [**Bioinformatics and its Applications in Plant Sciences**](https://www.linkedin.com/in/tahirhasan-cobam-uop/details/publications/) — *Universal Journal of Plant Science* (2025)
-- [**Advancements in CRISPR-Cas9 Technology for Plant Genome Editing**](https://www.linkedin.com/in/tahirhasan-cobam-uop/details/publications/) — *Universal Journal of Plant Science* (2025)
+- [**Recent Advances in Organocatalysis for Sustainable Organic Transformations**](https://journal-of-social-education.org/index.php/Jorunal/article/view/866) — *Physical Education, Health and Social Sciences* (2025)
+- [**Biochemistry of Plant–Virus Interactions: RNA Silencing, Host Proteins, and Biotechnology-Based Resistance**](https://doi.org/10.53762/grjnst.03.03.50) — *Global Research Journal of Natural Science and Technology* (2025)
+- [**Enzyme-Responsive Hydrogels for Targeted Therapeutic Delivery and Diagnostic Applications**](https://fmhr.net/index.php/fmhr/article/view/1035/857/857) — *Frontier in Medical and Health Research* (2025)
+- [**CRISPR-Based Genome Editing Technologies in Cancer Research and Their Applications in Functional Drug Screening**](https://jmhsr.com/index.php/jmhsr/article/view/572) — *Journal of Medical & Health Sciences Review* (2025)
+- [**Molecular Surveillance of 16S rRNA Methylase Genes in Aminoglycoside-Resistant Proteus mirabilis**](https://readersinsight.net/index.php/PJMLS/article/view/3371) — *Pak-Euro Journal of Medical and Life Sciences* (2025)
 
 ---
 
