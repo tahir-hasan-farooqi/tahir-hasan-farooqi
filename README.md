@@ -64,6 +64,18 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
+### 🧬 Live Projects
+
+<p align="center"><img src="assets/codon-ticker.svg" width="100%" alt="Codon ticker"/></p>
+
+<!-- PROJECTS:START -->
+| Project | Description | Stars | Forks | Language |
+|---|---|---|---|---|
+| _First tool shipping soon_ | CodonLab in progress | — | — | Python |
+<!-- PROJECTS:END -->
+
+<p align="center"><img src="assets/journey.svg" width="100%" alt="Research journey"/></p>
+
 ### 📚 Selected Publications
 
 - [**Recent Advances in Organocatalysis for Sustainable Organic Transformations**](https://journal-of-social-education.org/index.php/Jorunal/article/view/866) — *Physical Education, Health and Social Sciences* (2025)
