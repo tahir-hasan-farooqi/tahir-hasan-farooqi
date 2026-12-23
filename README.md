@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Tahir Hasan — Biotechnology, Bioinformatics, Agro-Biotechnology"/>
+  <img src="assets/hero.webp" width="100%" alt="Tahir Hasan — Biotechnology, Bioinformatics, Agro-Biotechnology"/>
   <br>
   <img src="https://github.com/tahir-hasan-farooqi.png" width="128" alt="Tahir Hasan"/>
   <br>
