@@ -47,7 +47,7 @@ Passionate **biotechnologist and bioinformatician** bridging wet-lab science wit
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="DNA helix divider"/></p>
 
-<h2 align="center">🌟 Featured Research</h2>
+<p align="left"><img src="assets/h-featured.svg" width="100%" alt="Featured Research"/></p>
 
 <p align="center">
   <a href="https://jmhsr.com/index.php/jmhsr/article/view/572"><img src="cards/crispr-cancer.svg" width="48%" alt="CRISPR Oncology"/></a>
