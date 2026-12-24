@@ -65,7 +65,7 @@ Biotechnologist and bioinformatician bridging wet-lab molecular biology with com
 <!-- PROJECTS:START -->
 | Project | Description | Stars | Forks | Language |
 |---|---|---|---|---|
-| [hasan-codon-studio](https://github.com/tahir-hasan-farooqi/hasan-codon-studio) | Hasan Codon Studio by Tahir Hasan — precision codon analysis: GC, CAI, Wright ENC, RSCU heatmap, SantaLucia Tm, 6-frame ORFs & HGVS variant consequence | ⭐ 1 | 🍴 0 | HTML |
+| [hasan-codon-studio](https://github.com/tahir-hasan-farooqi/hasan-codon-studio) | Hasan Codon Studio by Tahir Hasan — advanced codon analysis: GC, CAI, ENC, RSCU, Tm, ORF, variant consequence | ⭐ 1 | 🍴 0 | HTML |
 <!-- PROJECTS:END -->
 
 <p align="center"><img src="assets/journey.svg" width="100%" alt="Research journey"/></p>
