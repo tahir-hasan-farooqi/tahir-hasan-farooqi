@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150"><line x1="90" y1="70" x2="1110" y2="70" stroke="#A855F7" stroke-width="5" stroke-linecap="round" stroke-dasharray="16 10"><animate attributeName="stroke-dashoffset" from="0" to="-104" dur="3s" repeatCount="indefinite"/></line><circle cx="90" cy="70" r="17" fill="#7C3AED"/><circle cx="90" cy="70" r="8" fill="#38BDF8"/><text x="90" y="38" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="24" font-weight="700" fill="#2E1065">2020</text><text x="90" y="122" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="16" font-weight="600" fill="#4C1D95">BBT Lectures founded</text><circle cx="345" cy="70" r="17" fill="#7C3AED"/><circle cx="345" cy="70" r="8" fill="#38BDF8"/><text x="345" y="38" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="24" font-weight="700" fill="#2E1065">2023</text><text x="345" y="122" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="16" font-weight="600" fill="#4C1D95">BS Biotechnology · Distinction</text><circle cx="600" cy="70" r="17" fill="#7C3AED"/><circle cx="600" cy="70" r="8" fill="#38BDF8"/><text x="600" y="38" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="24" font-weight="700" fill="#2E1065">2024</text><text x="600" y="122" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="16" font-weight="600" fill="#4C1D95">Yi Connect · RSG Pakistan</text><circle cx="855" cy="70" r="17" fill="#7C3AED"/><circle cx="855" cy="70" r="8" fill="#38BDF8"/><text x="855" y="38" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="24" font-weight="700" fill="#2E1065">2025</text><text x="855" y="122" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="16" font-weight="600" fill="#4C1D95">5 publications · MS Verona</text><circle cx="1110" cy="70" r="17" fill="#7C3AED"/><circle cx="1110" cy="70" r="8" fill="#38BDF8"/><text x="1110" y="38" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="24" font-weight="700" fill="#2E1065">2026</text><text x="1110" y="122" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="16" font-weight="600" fill="#4C1D95">Open-source Bio-AI tools</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" role="img" aria-label="Tahir Hasan research journey 2020 to 2026">
+  <defs>
+    <linearGradient id="hasanBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080613"/>
+      <stop offset="52%" stop-color="#140D2E"/>
+      <stop offset="100%" stop-color="#0C0820"/>
+    </linearGradient>
+    <linearGradient id="hasanLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#E879F9"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="1192" height="148" rx="22" fill="url(#hasanBg)" stroke="url(#hasanLine)" stroke-opacity="0.55" stroke-width="1.6"/>
+  <line x1="100" y1="76" x2="1100" y2="76" stroke="url(#hasanLine)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="16 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="-104" dur="3.4s" repeatCount="indefinite"/>
+  </line>
+  <g font-family="Rajdhani,Segoe UI,sans-serif" text-anchor="middle">
+    <circle cx="100" cy="76" r="16" fill="#1A1336" stroke="#8B5CF6" stroke-width="3"/><circle cx="100" cy="76" r="6.5" fill="#38BDF8"/>
+    <text x="100" y="42" font-size="22" font-weight="700" fill="#F0EBFF">2020</text>
+    <text x="100" y="124" font-size="15.5" font-weight="600" fill="#C4B5FD">BBT Lectures Founded</text>
+
+    <circle cx="350" cy="76" r="16" fill="#1A1336" stroke="#A855F7" stroke-width="3"/><circle cx="350" cy="76" r="6.5" fill="#E879F9"/>
+    <text x="350" y="42" font-size="22" font-weight="700" fill="#F0EBFF">2023</text>
+    <text x="350" y="124" font-size="15.5" font-weight="600" fill="#C4B5FD">PM Laptop · Chief Proctor</text>
+
+    <circle cx="600" cy="76" r="16" fill="#1A1336" stroke="#E879F9" stroke-width="3"/><circle cx="600" cy="76" r="6.5" fill="#38BDF8"/>
+    <text x="600" y="42" font-size="22" font-weight="700" fill="#F0EBFF">2024</text>
+    <text x="600" y="124" font-size="15.5" font-weight="600" fill="#C4B5FD">BS Biotech · Yi Connect · ISCB</text>
+
+    <circle cx="850" cy="76" r="16" fill="#1A1336" stroke="#A855F7" stroke-width="3"/><circle cx="850" cy="76" r="6.5" fill="#34E69A"/>
+    <text x="850" y="42" font-size="22" font-weight="700" fill="#F0EBFF">2025</text>
+    <text x="850" y="124" font-size="15.5" font-weight="600" fill="#C4B5FD">5 Publications · Aspire</text>
+
+    <circle cx="1100" cy="76" r="16" fill="#1A1336" stroke="#38BDF8" stroke-width="3"/><circle cx="1100" cy="76" r="6.5" fill="#E879F9"/>
+    <text x="1100" y="42" font-size="22" font-weight="700" fill="#F0EBFF">2026</text>
+    <text x="1100" y="124" font-size="15.5" font-weight="600" fill="#C4B5FD">MSc Verona · Codon Studio</text>
+  </g>
+</svg>
