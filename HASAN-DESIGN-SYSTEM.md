@@ -64,8 +64,8 @@ Every Hasan interface uses CSS custom properties scoped to `[data-hasan-theme="d
   --hasan-card-bg: linear-gradient(155deg, rgba(26, 19, 54, 0.82) 0%, rgba(14, 10, 32, 0.94) 100%);
   --hasan-input-bg: rgba(8, 6, 19, 0.86);
   --hasan-inset-bg: rgba(8, 6, 20, 0.72);
-  --hasan-topbar-bg: rgba(12, 9, 28, 0.82);
-  --hasan-popover-bg: rgba(14, 10, 34, 0.97);
+  --hasan-topbar-bg: rgba(12, 9, 28, 0.96);
+  --hasan-popover-bg: rgba(14, 10, 34, 0.98);
 
   --hasan-tx: #f0ebff;
   --hasan-tx-soft: #dcd3f8;
@@ -108,8 +108,8 @@ Every Hasan interface uses CSS custom properties scoped to `[data-hasan-theme="d
   --hasan-card-bg: linear-gradient(155deg, #ffffff 0%, #f6efff 100%);
   --hasan-input-bg: #ffffff;
   --hasan-inset-bg: #f4eeff;
-  --hasan-topbar-bg: rgba(255, 255, 255, 0.88);
-  --hasan-popover-bg: rgba(255, 255, 255, 0.98);
+  --hasan-topbar-bg: rgba(255, 255, 255, 0.96);
+  --hasan-popover-bg: rgba(255, 255, 255, 0.99);
 
   --hasan-tx: #1a1033;
   --hasan-tx-soft: #2e1d57;
@@ -213,17 +213,20 @@ The **Hasan** emblem always behaves like a calm, precision orbital gyroscope —
 
 .hasan-disc-wrap {
   position: relative;
-  width: 146px;
-  height: 146px;
+  width: 162px;
+  height: 162px;
+  padding: 8px;
   margin: 0 auto 18px;
   display: flex;
   align-items: center;
   justify-content: center;
+  contain: strict;
 }
 
 .hasan-disc-wrap.hasan-disc-sm {
-  width: 108px;
-  height: 108px;
+  width: 124px;
+  height: 124px;
+  padding: 8px;
   margin-block-end: 14px;
 }
 
@@ -234,14 +237,14 @@ The **Hasan** emblem always behaves like a calm, precision orbital gyroscope —
 }
 
 .hasan-disc-orbit--outer {
-  inset: -8px;
+  inset: 0;
   border: 1.8px dashed rgba(139, 92, 246, 0.58);
+  will-change: transform;
 }
 
 .hasan-disc-orbit--inner {
-  inset: -1px;
+  inset: 7px;
   border: 1.4px solid rgba(232, 121, 249, 0.44);
-  box-shadow: 0 0 24px rgba(139, 92, 246, 0.34);
 }
 
 .hasan-disc-mask {
@@ -265,11 +268,10 @@ The **Hasan** emblem always behaves like a calm, precision orbital gyroscope —
   will-change: transform;
 }
 
-/* Activate continuous spin only when motion is allowed */
+/* Activate continuous GPU-only transform spin when motion is allowed */
 @media (prefers-reduced-motion: no-preference) {
   body:not(.hasan-motion-paused) .hasan-disc-img          { animation: hasan-spin 22s linear infinite; }
   body:not(.hasan-motion-paused) .hasan-disc-orbit--outer { animation: hasan-logo-ring 18s linear infinite; }
-  body:not(.hasan-motion-paused) .hasan-disc-orbit--inner { animation: hasan-ring-glow 3.4s ease-in-out infinite; }
 }
 
 /* Graceful pause on hover for detailed inspection */
@@ -285,7 +287,7 @@ The **Hasan** emblem always behaves like a calm, precision orbital gyroscope —
 
 ### Main Glass Panel (`.hasan-glass`)
 
-Every primary section sits inside a `.hasan-glass` panel featuring a deep layered translucent gradient, `1.5px` luminous violet border, subtle inset top highlight rim (`--hasan-rim`), and ultra-light SVG fractal-noise film grain (`opacity: 0.032`). **Never apply `backdrop-filter` to scrolling content cards** — keep `backdrop-filter` strictly on the sticky topbar and floating popovers for 120fps scrolling.
+Every primary section sits inside a `.hasan-glass` panel featuring a deep layered translucent gradient, `1.5px` luminous violet border, and subtle inset top highlight rim (`--hasan-rim`). **Never apply inline SVG `<feTurbulence>` noise filters or `backdrop-filter: blur(...)` to scrolling panels or sticky headers** — both trigger full-viewport Skia software re-rasterization and scroll jank on laptop GPUs.
 
 ```css
 .hasan-glass {
@@ -293,25 +295,10 @@ Every primary section sits inside a `.hasan-glass` panel featuring a deep layere
   background: var(--hasan-panel);
   border: 1.5px solid var(--hasan-glass-bd);
   border-radius: var(--hasan-r-xl); /* 26px */
-  box-shadow:
-    0 20px 54px -16px rgba(4, 2, 18, 0.65),
-    0 0 36px -14px var(--hasan-card-glow),
-    0 1px 0 var(--hasan-rim) inset;
+  box-shadow: 0 14px 36px -14px rgba(4, 2, 18, 0.52), 0 1px 0 var(--hasan-rim) inset;
   padding: 28px;
   margin-block-end: 22px;
 }
-
-.hasan-glass::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 0;
-}
-
-.hasan-glass > * { position: relative; z-index: 1; }
 ```
 
 ### Nested Feature / KPI Cards (`.hasan-card`)
@@ -385,29 +372,19 @@ Every primary section sits inside a `.hasan-glass` panel featuring a deep layere
 }
 ```
 
-### Shimmering Brand Title
+### Gradient Brand Title (Static Zero-Repaint)
+
+Keep gradient display titles static rather than animating `background-position` on `background-clip: text` (which triggers 60 main-thread paint invalidations per second):
 
 ```css
-@keyframes hasan-shim {
-  0%   { background-position: 0% 50%; }
-  100% { background-position: 200% 50%; }
-}
-
-.hasan-shimmer-title {
+.hasan-gradient-title {
   font-family: var(--hasan-font-display);
   font-weight: 700;
   letter-spacing: 0.06em;
-  background: linear-gradient(90deg, var(--hasan-tx), var(--hasan-pr2), var(--hasan-sky), var(--hasan-cy), var(--hasan-tx));
-  background-size: 200% auto;
+  background: linear-gradient(90deg, var(--hasan-tx), var(--hasan-pr2), var(--hasan-sky), var(--hasan-cy));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  body:not(.hasan-motion-paused) .hasan-shimmer-title {
-    animation: hasan-shim 6.5s linear infinite;
-  }
 }
 ```
 
@@ -522,9 +499,7 @@ Every primary action button uses a violet-to-magenta gradient fill, crisp top in
   border-radius: var(--hasan-r-pill);
   background: var(--hasan-topbar-bg);
   border: 1.5px solid var(--hasan-glass-bd);
-  backdrop-filter: blur(18px) saturate(160%);
-  -webkit-backdrop-filter: blur(18px) saturate(160%);
-  box-shadow: 0 14px 36px -10px rgba(4, 2, 16, 0.52), 0 1px 0 var(--hasan-rim) inset;
+  box-shadow: 0 10px 26px -10px rgba(4, 2, 16, 0.45);
   flex-wrap: wrap;
 }
 
@@ -577,8 +552,7 @@ Never render custom dropdown menus using `position: absolute` inside `overflow: 
   border-radius: var(--hasan-r-md);
   border: 1.5px solid var(--hasan-glass-bd);
   background: var(--hasan-popover-bg);
-  backdrop-filter: blur(20px) saturate(160%);
-  box-shadow: 0 22px 50px rgba(4, 2, 18, 0.65);
+  box-shadow: 0 18px 42px rgba(4, 2, 18, 0.62);
   color: var(--hasan-tx);
   min-width: 240px;
   max-width: min(340px, calc(100vw - 24px));
@@ -626,10 +600,12 @@ Never render custom dropdown menus using `position: absolute` inside `overflow: 
 Every Hasan project MUST pass these engineering gates before release:
 
 1. **Native Cursor Only:** NEVER set `cursor: none` or spawn mouse-trail DOM particles/sparks. Researchers rely on a crisp, instant native cursor for selecting DNA strings, hovering charts, and copying tables.
-2. **120fps Scrolling:**
-   - Limit `backdrop-filter: blur(...)` to the sticky `.hasan-topbar` and open popovers ONLY.
-   - Never use `background-attachment: fixed`.
-   - Animate strictly compositor-friendly properties (`transform`, `opacity`, `background-position`). Never animate `box-shadow`, `width`, `height`, or `top/left` in infinite keyframes.
+2. **True 120fps Scrolling:**
+   - **Zero `<feTurbulence>` noise overlays** on large glass containers.
+   - **Zero `backdrop-filter: blur(...)`** on sticky topbars or scrolling content (use high-opacity `0.96` themed surfaces instead).
+   - **Zero `background-attachment: fixed`**, and **zero infinite `background-position` or SVG `stroke-dashoffset` repaints**.
+   - Animate strictly GPU-composited `transform` (e.g., spinning disc isolated inside `contain: strict` with `will-change: transform`).
+   - Defer strictly below-the-fold heavy sections with `content-visibility: auto; contain-intrinsic-size: auto none auto <height>` plus `@supports not (content-visibility: auto)` fallback `contain: layout style paint`.
 3. **Zero Blocking Preloaders:** Never lock users behind a multi-second splash screen. Content must paint immediately on first frame.
 4. **Asset Efficiency:** Never inline duplicate copies of the same base64 image or font in one HTML file. Reference `logo.webp` directly or bind a single shared constant once in JS.
 5. **Motion Accessibility:**
