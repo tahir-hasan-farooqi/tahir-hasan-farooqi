@@ -65,8 +65,9 @@ Biotechnologist and bioinformatician bridging wet-lab molecular biology with com
 <!-- PROJECTS:START -->
 | Project | Description | Stars | Forks | Language |
 |---|---|---|---|---|
+| [erasmus-with-hasan](https://github.com/tahir-hasan-farooqi/erasmus-with-hasan) | Erasmus with Hasan by Tahir Hasan — Live hourly-synced EU EACEA Biology, Biotechnology & Bioinformatics Erasmus Mundus Radar with RSS, ICS reminders, 3-way compare, Kanban pipeline & document vault | ⭐ 1 | 🍴 0 | HTML |
+| [hasan-codon-studio](https://github.com/tahir-hasan-farooqi/hasan-codon-studio) | Hasan Codon Studio by Tahir Hasan — 22 validated codon usage, Sharp & Li CAI, Wright ENC, 64-codon RSCU heatmap, HGVS variant, 6-frame ORF & SantaLucia Tm metrics with <1e-9 Python-JS parity | ⭐ 1 | 🍴 0 | HTML |
 | [hasan-primer-studio](https://github.com/tahir-hasan-farooqi/hasan-primer-studio) | Hasan Primer Studio by Tahir Hasan — variant-aware, thermodynamically harmonized PCR/qPCR/Cloning/CRISPR primer design (SantaLucia + Owczarzy 3-regime Tm, multi-ancestry allele-dropout auto-redesign, thermodynamic specificity, virtual gel & <1e-9 Python-JS parity) | ⭐ 1 | 🍴 0 | HTML |
-| [hasan-codon-studio](https://github.com/tahir-hasan-farooqi/hasan-codon-studio) | Hasan Codon Studio by Tahir Hasan — advanced codon analysis: GC, CAI, ENC, RSCU, Tm, ORF, variant consequence | ⭐ 1 | 🍴 0 | HTML |
 <!-- PROJECTS:END -->
 
 <p align="center"><img src="assets/journey.svg" width="100%" alt="Research journey"/></p>
